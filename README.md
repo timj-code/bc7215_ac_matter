@@ -1,5 +1,7 @@
 # Matter Protocol Air Conditioner Controller for Any Brand (ESP32 + BC7215 Project)
 
+**I've made a dedicated hardware as an upgrade of this project, it also has an onboard temperature and humidity sensor.**  [https://github.com/timj-code/universal_ac_controller](https://github.com/timj-code/universal_ac_controller)
+
 ## Key Features
 
 - Connect virtually any air conditioner—old or new, directly to Apple Home, Google Home, or Home Assistant
